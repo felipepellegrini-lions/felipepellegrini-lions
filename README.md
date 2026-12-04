@@ -1,9 +1,9 @@
 <div align="center">
 
+  <img width="100%" src="https://gitshine.com/card/felipepellegrini-lions" />
 
+  <br/>
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=felipepellegrini-lions&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipepellegrini-lions&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipepellegrini-lions&theme=tokyonight" />
 
 </div>
